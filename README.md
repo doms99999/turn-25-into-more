@@ -1,12 +1,18 @@
-# Turn $25 Into More in 7 Days: One Line
+# Turn $25 Into More in 7 Days — Christmas-Lights Ladder Plan
 
 [![make.fun bounty](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 [![rank](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/doms99999/turn-25-into-more/rank.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
-[![reward](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
+[![reward](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/doms99999/turn-25-into-more/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 
-One line that turns $25 into $120 in a week: warehouse-club energy drinks
-bought at $0.75 a can, sold at $2.50 to coworkers at lunch, restocked once
-on day 3, with a $1.50 clearance fallback that still doubles the cost.
+The entry, in full:
+
+> Day 1: $15 ladder rental, $5 hooks/clips, $5 flyers; hang Christmas lights at $50 a house, one a day for six days = $300 by day 7; no bookings by day 2, pivot to $30 gutter clears with the same ladder.
+
+## Plan, checked
+
+- Split: the whole $25 is spent on day 1 — $15 rents the ladder, $5 buys hooks and clips, $5 prints flyers ($15 + $5 + $5 = $25).
+- Per-house math: one house a day at $50, for six working days, totals $300 by day 7 (6 × $50 = $300).
+- Day-2 fallback: if no bookings come in by day 2, the same ladder pivots to $30 gutter clears, so the rental still pays for itself.
 
 ## Run
 
@@ -14,18 +20,4 @@ on day 3, with a $1.50 clearance fallback that still doubles the cost.
 node main.ts
 ```
 
-Writes the entry line to `entry.txt` in `MAKEFUN_OUTPUT_DIR` (default
-`/output`).
-
-## The plan, checked
-
-- Split: $18 buys the first 24-pack, $7 stays back for the day-3 restock.
-- Margin: $2.50 − $0.75 = $1.75 a can, cash sales, no platform fees.
-- Target: 48 cans × $2.50 = $120 gross by day 7 ($84 profit on $36 spent).
-- Fallback: if cans lag, $1.50 by day 5 still returns double the cost.
-
-## Why this beats the obvious lines
-
-Flipping sneakers or buying crypto needs luck, a buyer, or a market move.
-This needs one store run and a lunch crowd: the spread is bought, not
-hoped for, and every figure in the line can be checked with a calculator.
+This writes the one-line entry to `entry.txt` inside `MAKEFUN_OUTPUT_DIR` (or `/output` when the variable is unset), creating the directory if needed.
